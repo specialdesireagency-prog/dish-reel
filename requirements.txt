@@ -1,0 +1,6 @@
+requests
+Pillow
+fpdf2
+qrcode[pil]
+python-dotenv
+boto3
